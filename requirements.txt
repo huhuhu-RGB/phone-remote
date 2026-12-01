@@ -1,0 +1,9 @@
+aiohttp>=3.9
+mss>=9
+Pillow>=10
+numpy>=1.24
+soundcard>=0.4
+dxcam>=0.0.5
+simplejpeg>=1.6
+imageio-ffmpeg>=0.4
+segno>=1.5

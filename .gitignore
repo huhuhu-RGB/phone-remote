@@ -1,0 +1,32 @@
+# 运行数据（设备令牌、审计、会话、账户）
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.spec
+*.egg-info/
+
+# 第三方依赖（用 requirements.txt 安装）
+libs/
+
+# Android 构建产物与签名
+android/classes/
+android/dex/
+android/base.apk
+android/aligned.apk
+android/phone-remote.apk
+android/*.jks
+android/*.keystore
+
+# 本地工具链与压缩包
+tools/
+*.zip
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
