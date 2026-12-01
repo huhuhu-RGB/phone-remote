@@ -1,3 +1,12 @@
+[![下载](https://img.shields.io/github/v/release/huhuhu-RGB/phone-remote?label=%E4%B8%8B%E8%BD%BD)](https://github.com/huhuhu-RGB/phone-remote/releases/latest)
+
+## 下载（普通用户看这里）
+
+不想装 Python、不想编译？直接去 **[Releases](https://github.com/huhuhu-RGB/phone-remote/releases/latest)** 下载：
+
+- **phone-remote.zip**：Windows 端（解压运行 `phone-remote.exe`）+ 安卓 `phone-remote.apk` + 使用说明
+
+电脑需要 Windows 10/11，手机需要 Android 8.0 以上。
 # phone-remote · 手机远控
 
 用手机在局域网 / 校园网里远程控制自己的 Windows 电脑。电脑端是 Python 服务 + 网页前端，手机端是一个很小的 Android WebView 壳，不装 App 也能用浏览器直接连。
